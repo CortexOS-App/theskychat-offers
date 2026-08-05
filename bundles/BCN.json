@@ -1,0 +1,52 @@
+{
+  "v": 1,
+  "dest": "BCN",
+  "city": "Barcelona",
+  "ttlHours": 72,
+  "offers": [
+    {
+      "id": "bcn-esim-01",
+      "vertical": "esim",
+      "title": "Landing without data?",
+      "body": "eSIM for Spain, active in 2 minutes. No roaming surprises.",
+      "cta": "Get the eSIM",
+      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-esim.jpg",
+      "url": "https://example.com/esim?dest=BCN&aff=TEST",
+      "priority": 10,
+      "slots": ["boarding", "chat", "landing"]
+    },
+    {
+      "id": "bcn-transfer-01",
+      "vertical": "transfer",
+      "title": "Skip the taxi line",
+      "body": "Aerobus + private transfers from El Prat, booked in one tap.",
+      "cta": "Book a transfer",
+      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-transfer.jpg",
+      "url": "https://example.com/transfer?dest=BCN&aff=TEST",
+      "priority": 9,
+      "slots": ["landing"]
+    },
+    {
+      "id": "bcn-hotel-01",
+      "vertical": "hotel",
+      "title": "Still need a room tonight?",
+      "body": "Last-minute Barcelona stays near the Gothic Quarter.",
+      "cta": "Find hotels",
+      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-hotel.jpg",
+      "url": "https://example.com/hotels?dest=BCN&aff=TEST",
+      "priority": 6,
+      "slots": ["boarding", "landing"]
+    },
+    {
+      "id": "bcn-tours-01",
+      "vertical": "tours",
+      "title": "Sagrada Família, skip the line",
+      "body": "Timed-entry tickets and small-group tours for tomorrow.",
+      "cta": "See tours",
+      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-tours.jpg",
+      "url": "https://example.com/tours?dest=BCN&aff=TEST",
+      "priority": 5,
+      "slots": ["landing"]
+    }
+  ]
+}
