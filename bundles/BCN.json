@@ -10,7 +10,7 @@
       "title": "Landing without data?",
       "body": "eSIM for Spain, active in 2 minutes. No roaming surprises.",
       "cta": "Get the eSIM",
-      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-esim.jpg",
+      "img": "https://theskychat.github.io/theskychat-offers/images/bcn-esim.jpg",
       "url": "https://example.com/esim?dest=BCN&aff=TEST",
       "priority": 10,
       "slots": ["boarding", "chat", "landing"]
@@ -21,7 +21,7 @@
       "title": "Skip the taxi line",
       "body": "Aerobus + private transfers from El Prat, booked in one tap.",
       "cta": "Book a transfer",
-      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-transfer.jpg",
+      "img": "https://theskychat.github.io/theskychat-offers/images/bcn-transfer.jpg",
       "url": "https://example.com/transfer?dest=BCN&aff=TEST",
       "priority": 9,
       "slots": ["landing"]
@@ -32,7 +32,7 @@
       "title": "Still need a room tonight?",
       "body": "Last-minute Barcelona stays near the Gothic Quarter.",
       "cta": "Find hotels",
-      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-hotel.jpg",
+      "img": "https://theskychat.github.io/theskychat-offers/images/bcn-hotel.jpg",
       "url": "https://example.com/hotels?dest=BCN&aff=TEST",
       "priority": 6,
       "slots": ["boarding", "landing"]
@@ -43,7 +43,7 @@
       "title": "Sagrada Família, skip the line",
       "body": "Timed-entry tickets and small-group tours for tomorrow.",
       "cta": "See tours",
-      "img": "https://cortexos-app.github.io/theskychat-offers/images/bcn-tours.jpg",
+      "img": "https://theskychat.github.io/theskychat-offers/images/bcn-tours.jpg",
       "url": "https://example.com/tours?dest=BCN&aff=TEST",
       "priority": 5,
       "slots": ["landing"]
